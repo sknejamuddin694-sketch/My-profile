@@ -14,5 +14,3 @@ npm run dev
 ```bash
 npm run build
 ```
-
-Cloudflare Workers Static Assets deployment is configured through the repository build pipeline.
